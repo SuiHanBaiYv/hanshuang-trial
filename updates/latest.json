@@ -1,16 +1,17 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "publishedAt": "2026-12-19",
   "notes": [
-    "修复更新检查地址为可用仓库，新增跳过单元挑战与雪人一家生图精灵动画",
-    "系统从单元抽 5 道题考你，错一题立即失败，全对直接跳过并解锁后续内容",
-    "6 位雪人各有语音包与情感语音；跳过挑战时爸爸秀木棍手臂造型，胜利捶胸喊「好耶！！！」、失败转身沮丧"
+    "修复答题语音拖到下一题才播出、与下一题语音重叠；点继续/换题立即掐断旧语音并作废旧回调",
+    "读题语音区分新男声/新女声包（男 _m / 女 _f），女声不再复用旧语音；奶奶换用更贴合的老年女声",
+    "每位雪人增加中文名牌（爸爸/妈妈/爷爷/奶奶/弟弟/妹妹），爷爷和奶奶图标不再看混",
+    "雪人情感语音裁剪首尾静音，应答更跟手"
   ],
   "installer": {
     "urls": [
-      "https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.6/FrostTrial-Setup-1.0.6.exe"
+      "https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.7/FrostTrial-Setup-1.0.7.exe"
     ],
-    "size": 147265960,
-    "sha256": "ced7820ed56f350b55f9682e7cfad64818c27a20f467c2eedbf0decc5abcfb16"
+    "size": 161819568,
+    "sha256": "02f7e903545e808da7370de36e3e6927d45bb42518e7cce004bf30eb30976ce4"
   }
 }
