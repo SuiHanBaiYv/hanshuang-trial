@@ -1,0 +1,16 @@
+{
+  "version": "1.0.6",
+  "publishedAt": "2026-12-19",
+  "notes": [
+    "修复更新检查地址为可用仓库，新增跳过单元挑战与雪人一家生图精灵动画",
+    "系统从单元抽 5 道题考你，错一题立即失败，全对直接跳过并解锁后续内容",
+    "6 位雪人各有语音包与情感语音；跳过挑战时爸爸秀木棍手臂造型，胜利捶胸喊「好耶！！！」、失败转身沮丧"
+  ],
+  "installer": {
+    "urls": [
+      "https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.6/FrostTrial-Setup-1.0.6.exe"
+    ],
+    "size": 147265960,
+    "sha256": "ced7820ed56f350b55f9682e7cfad64818c27a20f467c2eedbf0decc5abcfb16"
+  }
+}
