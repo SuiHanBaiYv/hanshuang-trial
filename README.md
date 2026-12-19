@@ -1,2 +1,3 @@
-# hanshuang-trial
-寒霜试炼 FrostTrial desktop app (releases &amp; updates)
+# 寒霜试炼（FrostTrial）发布仓库
+
+安装包与更新清单发布在这里。
