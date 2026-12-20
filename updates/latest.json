@@ -1,19 +1,20 @@
 {
-  "version": "1.0.8",
-  "publishedAt": "2026-12-19",
+  "version": "1.0.8.1",
+  "publishedAt": "2026-12-20",
   "notes": [
-    "修复应用内更新下载失败：GitHub 直连不通时自动切换加速镜像（并行探路、断流自动换线），仍严格校验 SHA-256 与数字签名",
-    "更新清单同时提供多条下载线路，「用浏览器下载」也默认走可用镜像",
-    "移除雪人下方的名字标签；六位雪人靠帽子、围巾、胡子等外形特征和专属语音逐一对应，爷爷与奶奶不再混淆"
+    "修复做完题后复读英文会冒出系统合成音或旧语音：现在只用当前雪人自己的新语音（男 _m / 女 _f），缺少片段时安静跳过",
+    "跟读句子时雪人的嘴只在真正发声时开合、词尾立刻停下；逐词高亮框按每个词的真实发音时间推进，不再抢拍或拖拍",
+    "妈妈的中文语音改用 96kbps 高品质重录并裁掉首尾静音，听感更清晰",
+    "顺带修复「选出你听到的句子」选错也会判对的问题"
   ],
   "installer": {
     "urls": [
-      "https://hk.gh-proxy.com/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8/FrostTrial-Setup-1.0.8.exe",
-      "https://gh-proxy.org/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8/FrostTrial-Setup-1.0.8.exe",
-      "https://ghfast.top/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8/FrostTrial-Setup-1.0.8.exe",
-      "https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8/FrostTrial-Setup-1.0.8.exe"
+      "https://hk.gh-proxy.com/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.1/FrostTrial-Setup-1.0.8.1.exe",
+      "https://gh-proxy.org/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.1/FrostTrial-Setup-1.0.8.1.exe",
+      "https://ghfast.top/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.1/FrostTrial-Setup-1.0.8.1.exe",
+      "https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.1/FrostTrial-Setup-1.0.8.1.exe"
     ],
-    "size": 161836808,
-    "sha256": "d43f812224e5eb8d62515ef2fb61be3bbe3272e40c09efe173ba8280806add75"
+    "size": 161965136,
+    "sha256": "b1dc5e25305954b350e738b2a0c833fa4466ffe9493a25670c819e1fe5a3f982"
   }
 }
