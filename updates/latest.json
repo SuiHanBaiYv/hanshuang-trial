@@ -1,18 +1,18 @@
 {
-  "version": "1.0.8.3",
+  "version": "1.0.8.4",
   "publishedAt": "2026-12-22",
   "notes": [
-    "修复通过「跳过」挑战后课程路径仍停在原处的问题：点「继续」回到学习页时会平滑跳到下一个单元的第一课，并轻跳提示落点",
-    "其余功能与 1.0.8.2 一致"
+    "修复单元显示为「已完成」后横幅上的「跳过」按钮消失的问题：现在所有可进入的单元都保留「跳过」按钮",
+    "已完成单元点「跳过」可再次挑战（当作巩固练习，不重复发宝石），不再只是提示已完成"
   ],
   "installer": {
     "urls": [
-      "https://hk.gh-proxy.com/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.3/FrostTrial-Setup-1.0.8.3.exe",
-      "https://gh-proxy.org/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.3/FrostTrial-Setup-1.0.8.3.exe",
-      "https://ghfast.top/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.3/FrostTrial-Setup-1.0.8.3.exe",
-      "https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.3/FrostTrial-Setup-1.0.8.3.exe"
+      "https://hk.gh-proxy.com/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.4/FrostTrial-Setup-1.0.8.4.exe",
+      "https://gh-proxy.org/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.4/FrostTrial-Setup-1.0.8.4.exe",
+      "https://ghfast.top/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.4/FrostTrial-Setup-1.0.8.4.exe",
+      "https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.4/FrostTrial-Setup-1.0.8.4.exe"
     ],
-    "size": 222910112,
-    "sha256": "2e8353d73b51103e4abfde2dfee80bd65b78374a596f72bb2f0459e9979f6c72"
+    "size": 222903016,
+    "sha256": "653f448378c7d50c4ede1b5702394a53972c8c57130b711c45a4d5616eb4f0c8"
   }
 }
