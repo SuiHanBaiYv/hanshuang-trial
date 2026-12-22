@@ -1,20 +1,18 @@
 {
-  "version": "1.0.8.2",
-  "publishedAt": "2026-12-20",
+  "version": "1.0.8.3",
+  "publishedAt": "2026-12-22",
   "notes": [
-    "六位雪人各自拥有独一无二的英文声线（爸爸 Guy、妈妈 Jenny、爷爷 Christopher、奶奶 Michelle、弟弟 Brian、妹妹 Ana 童声），读题、复读、表扬都用各自的声线",
-    "修复打怪单词卡「读例句」有时不出声：补齐全部 190 条例句的男女声语音",
-    "修复读单个单词时嘴型拖到尾部静音才停：全部 6 种声线 × 455 个单词都按真实发声起止控制嘴型",
-    "新手初始宝石调整为 200"
+    "修复通过「跳过」挑战后课程路径仍停在原处的问题：点「继续」回到学习页时会平滑跳到下一个单元的第一课，并轻跳提示落点",
+    "其余功能与 1.0.8.2 一致"
   ],
   "installer": {
     "urls": [
-      "https://hk.gh-proxy.com/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.2/FrostTrial-Setup-1.0.8.2.exe",
-      "https://gh-proxy.org/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.2/FrostTrial-Setup-1.0.8.2.exe",
-      "https://ghfast.top/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.2/FrostTrial-Setup-1.0.8.2.exe",
-      "https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.2/FrostTrial-Setup-1.0.8.2.exe"
+      "https://hk.gh-proxy.com/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.3/FrostTrial-Setup-1.0.8.3.exe",
+      "https://gh-proxy.org/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.3/FrostTrial-Setup-1.0.8.3.exe",
+      "https://ghfast.top/https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.3/FrostTrial-Setup-1.0.8.3.exe",
+      "https://github.com/SuiHanBaiYv/hanshuang-trial/releases/download/v1.0.8.3/FrostTrial-Setup-1.0.8.3.exe"
     ],
-    "size": 222902160,
-    "sha256": "698fcacbd764f1496721d0981045027950a8dc635904f5bbcab787c7729150b5"
+    "size": 222910112,
+    "sha256": "2e8353d73b51103e4abfde2dfee80bd65b78374a596f72bb2f0459e9979f6c72"
   }
 }
